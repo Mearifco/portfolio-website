@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>MyPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="800">
+                <span>Mary</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#skils">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="#projects">Projects</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="#contact">Contact Us</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about" >About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel"></i>
+                
+            </div>
+        </div>
+    </nav>
+        <section id="home">
+            <div class="main-container">
+                <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                    <img src="images/rose.jfif" alt=" Profile">
+                </div>
+                <div class="content">
+                    <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hey I'm <span>Mary Rose Fallarco</span></h1>
+                    <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a <span></span></div>
+                    <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">Full Stack Web Developer</p>
+                    <p>I build responsive, user-friendly, and scalable web applications using modern web technologies. Passionate about creating clean interfaces, writing efficient code, and continuously improving my skills in both front-end and back-end development.</p>
+                    <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                        <a href="https://github.com/Mearifco/github-portfolio.git" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.facebook.com/share/1CwqX1b8tZ/" target="_blank" rel="noopener noreferrer"> <i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/yez_meari/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" target="_blank" rel="noopener noreferrer"></i></a>
+                        <a href="https://ph.pinterest.com/settings" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                   <div class="btn">
+    <a href="images/resume.png" target="_blank">
+        <button>View CV</button>
+    </a>
+</div></section>
+                       
+                        
+                        <div class="scroll-down" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="1400"></div>
+
+                    
+        
+
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+          AOS.init({offset:0});
+        </script>
+        <script>
+            function hamburg(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(0px)"
+            }
+            function cancel(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(-500px)"
+            }
+        </script>
+        
+
+
+
+
+
+
+<section id="about" class="about">
+    <div class="about-text">
+            <i class="fa-solid fa-angles-down"></i>
+        <div class="about-image">
+         <div class="about-image">
+    <a href="images/project1.jpg" target="_blank">
+        <img src="images/project1.jpg" alt="Beach" width="250" height="350">
+    </a>
+</div>
+        <article class="about-text">
+            <strong><h2>ABOUT ME</h2></strong>
+            <p>
+                Hello! I'm <strong>Mary Rose Fallarco</strong>, an aspiring Full Stack Web Developer
+                passionate about creating responsive, user-friendly, and visually appealing websites.
+                I enjoy learning new technologies and improving my skills through real-world projects.
+            </p>
+
+            <p>
+                I am currently studying web development while building personal projects and completing
+                freeCodeCamp certifications. My goal is to become a professional developer who creates
+                websites that are both beautiful and functional.
+            </p>
+
+            <h3>Career Goal</h3>
+
+            <p>
+                I aim to become a skilled Full Stack Web Developer who creates accessible,
+                responsive, and innovative web applications while continuously learning new
+                technologies and contributing to meaningful projects.
+            </p>
+
+            <a href="#contact" class="about-btn">Let's Talk</a>
+        </article>
+
+    </div>
+</section>
+<br>
+<section id="skills" class="skills">
+
+    <article class="skills-intro">
+        <h2>MY SKILLS</h2>
+
+        <p>
+            Throughout my learning journey, I have developed a strong foundation
+            in web development and graphic design. I continuously improve my
+            technical and creative skills by building personal projects,
+            completing online courses, and exploring modern web technologies.
+        </p>
+    </article>
+
+    <article class="skill-container">
+
+        <div class="skill-box">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Build semantic and accessible web pages.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Create responsive layouts and modern designs.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Add interactive features and dynamic content.</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fa-solid fa-pen-ruler"></i>
+            <h3>Graphic Design</h3>
+            <p>Create logos, posters, social media graphics, and UI mockups.</p>
+        </div>
+
+    </article>
+
+</section>
+
+<section id="projects" class="projects">
+
+    <h2>MY PROJECTS</h2>
+    <p>Here are some of the projects I have built and deployed.</p>
+
+    <article class="project-card">
+
+        <div class="project-image">
+            <h3>Social Issues Website</h3>
+
+            <a href="images/project2.jpg" target="_blank">
+                <img src="images/project2.jpg" alt="Social Issues Website" width="250" height="350">
+            </a>
+        </div>
+
+        <div class="project-content">
+
+            <p>
+    The <strong>SafeSpace Standard</strong> is a responsive website developed using <strong>HTML</strong>, <strong>CSS</strong>, <strong>GitHub</strong>, and deployed with <strong>Vercel</strong>. 
+    This project is designed to support children and youth by providing helpful information, guidance, and resources in a safe and accessible online environment.
+     It demonstrates my ability to build responsive websites, use version control with GitHub, and deploy web applications through Vercel.
+</p>
+
+           
+            <a href="https://social-issues.vercel.app"
+               target="_blank"
+               class="project-btn">
+                <i class="fa-solid fa-up-right-from-square"></i>
+                View My Project
+            </a>
+
+        </div>
+
+    </article>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <div class="contact-container">
+
+        <article class="contact-info">
+            <h2>Contact Me</h2>
+
+            <p>
+                Thank you for visiting my portfolio. If you have any questions,
+                project opportunities, or would like to work with me, feel free
+                to send me a message. I will get back to you as soon as possible.
+            </p>
+            <br>
+        </article>
+
+        <form class="contact-form">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required>
+            <br>
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@gmail.com"
+                required>
+            <br>
+            <label for="subject">Subject</label>
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter the subject"
+                required>
+            <br>
+            <label for="comments">Message</label>
+            <textarea
+                id="comments"
+                name="comments"
+                rows="6"
+                placeholder="Write your message here..."
+                required></textarea>
+
+            <button type="submit">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+</body>
+</html>
